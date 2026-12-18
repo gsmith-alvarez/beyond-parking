@@ -2,41 +2,52 @@
 
 [Open the 14-slide deck](https://gsmith-alvarez.github.io/beyond-parking/) · [Download for offline use](https://github.com/gsmith-alvarez/beyond-parking/raw/refs/heads/main/index.html) · [Deck references and report notes](REFERENCES.md)
 
-**What can a parking space offer someone who isn’t parking?** Beyond Parking explores temporary services at Green P Carpark 91 near Jane Station. The deck starts with a two-space pop-up, compares three ways to run a business on site, then shows how the same idea could grow into a one-evening market.
+We ran a one-day pop-up at York University’s Atkinson Parking Lot. The Blender renderings show how we’d try a similar idea at Green P Carpark 91, across from Jane Station.
 
-The team tested a temporary pop-up at York University. The Carpark 91 scenes are **design proposals**, not photographs of that pilot or completed installations.
+We’d start with a stand in two parking spaces just inside the Armadale Avenue entrance. Someone leaving the station could pick up an order on the way home. Once the vendor packs up, drivers get both spaces back.
 
-## Walk through the deck
+The deck also compares how much room a food truck, a seasonal kiosk and a permanent café would need. For the night market, we modelled what it would take to use the east parking area for just one evening.
 
-Use landscape mode. Tap **Next** to advance or the grid icon to jump to a slide. For an offline presentation, open the downloaded `index.html` in a WebGL-capable browser.
+## Choosing figures for a report
 
-| Slide | What to look for | What to try |
-| --- | --- | --- |
-| 01 · Carpark 91 | How Jane Station, the two parking areas and the proposed vendor space relate. | Locate the west edge facing Armadale Avenue. |
-| 02 · Our purpose | “We want to create spaces that serve not just vehicles, but the people in the community.” | Use this as the project’s opening statement. |
-| 03 · Temporary pop-ups | The smallest test is a two-space stand. A weekend pop-up and bike clinic show how the service can change. | Compare the setups with ordinary parking. |
-| 04 · Business opportunity | Why a vendor might serve people already passing through the site. | Consider which customer trip the vendor could save. |
-| 05 · Reaching customers | Examples of how a proposed Green P notification might work. | Tap a business type to change the sample alert. |
-| 06 · Food truck | A mobile business using four spaces. | Rotate the truck and switch to **Parking only**. |
-| 07 · Semi-permanent kiosk | A seasonal counter on the same four-space footprint. | Compare the serving side with the truck. |
-| 08 · Permanent storefront | A five-space café as a separate long-term option. | Rotate the model to inspect the seating and entrance. |
-| 09 · Service options | Six uses compared by the number of spaces they need. | Use this board for a side-by-side figure in a report. |
-| 10 · Vendor packages | Community, Standard and Promoted describe service and marketing, not building types. | Select a package to see its example. |
-| 11 · Booking calculator | Illustrative temporary booking costs. | Hold the space count constant and vary time, days or locations. |
-| 12 · The case for TPA | Historical parking revenue and a municipal permit precedent. | Open the two cited reports before comparing the figures. |
-| 13 · Night market | A temporary event in the east parking area. | Choose a view, then drag the **Day / night** divider. |
-| 14 · Scaling up | How 24 portable tents and three food trucks could fit for one evening. | Note the 92 spaces still available and the return to 148 after teardown. |
+You can [download all 20 figures as PNGs](https://github.com/gsmith-alvarez/beyond-parking/releases/download/handoff-v1/Beyond-Parking-Figures.zip) without opening Blender.
 
-## Find the right Blender scene
+For a short overview, we’d use the site plan on **slide 1**, the pop-up layouts on **slide 3** and the side-by-side comparison on **slide 9**. Add **slide 14** to show how the east parking area could host a market and reopen to drivers after teardown.
 
-[Download the four editable Blender files](https://github.com/gsmith-alvarez/beyond-parking/releases/download/handoff-v1/Beyond-Parking-Blender.zip) · [Download the deck figures without Blender](https://github.com/gsmith-alvarez/beyond-parking/releases/download/handoff-v1/Beyond-Parking-Figures.zip)
+The [figure index and report notes](REFERENCES.md) match each image to its filename and point to the sections of our team report that cover the campus pilot. They also explain which site figures and prices we used in the deck.
 
-1. Extract the ZIP. Open **`GreenP_91_TPA.blend`** in Blender 5.3.1. This is the deck master. It opens on the night market.
-2. In the **Scene** selector at the top right, switch to **00 Base Site**. Change scenes rather than turning individual collections on and off. Each scene already pairs the design with the correct parked cars and camera.
-3. Press **Numpad 0** to toggle the active camera, or choose **View → Cameras → Active Camera**. Orbit with the middle mouse button, pan with Shift + middle mouse, and scroll to zoom.
-4. For a new still, use **F12**, then **Image → Save As**. To edit, save a working copy first. The scenes share the `Base_Site` collection, so changing it can affect several views.
+## Presenting the deck
 
-| Master scene | Use in the deck | Spaces in use by the concept | Parking left |
+On a tablet, turn the screen sideways. Tap **Next** to move forward or the grid icon to jump to a slide. To present offline, open the downloaded `index.html` in a browser that supports WebGL.
+
+| Slide | What to show |
+| --- | --- |
+| 01 · Carpark 91 | Find Jane Station on the left. The proposed stand is across Armadale Avenue, on the west edge of the first parking area. |
+| 02 · Our purpose | “We want to create spaces that serve not just vehicles, but the people in the community.” |
+| 03 · Temporary pop-ups | Compare everyday parking with the two-space stand, the weekend pop-up and the bike clinic. |
+| 04 · Business opportunity | A vendor could reach commuters who already pass the stand and save them a separate trip. |
+| 05 · Reaching customers | Tap a business type to see an example of the alert a customer could receive through the Green P app. |
+| 06 · Food truck | Rotate the truck, then switch to **Parking only** to see the four spaces it would use. |
+| 07 · Semi-permanent kiosk | The seasonal kiosk fits in the same four spaces. Compare its serving counter with the truck’s window. |
+| 08 · Permanent storefront | Rotate the five-space café to see where customers would enter and sit. |
+| 09 · Service options | Compare how many parking spaces each of the six options would need. |
+| 10 · Vendor packages | Select Community, Standard or Promoted to see which services and advertising each package includes. |
+| 11 · Booking calculator | Try the two-space stand for one day. Keep the space count at two and change the hours, days or locations to see how the estimated price changes. |
+| 12 · The case for TPA | Open the two sources. One gives historical parking revenue at Carpark 91. The other shows what Toronto charged for an on-street courier permit. |
+| 13 · Night market | Choose a camera angle, then select **Day / night** and drag the divider to compare the same area before and during the market. |
+| 14 · Scaling up | With 24 portable tents and three food trucks in the east parking area, 92 spaces would stay open. After teardown, drivers could use all 148 again. |
+
+## Exploring the Blender files
+
+[Download the four editable Blender files](https://github.com/gsmith-alvarez/beyond-parking/releases/download/handoff-v1/Beyond-Parking-Blender.zip) and extract the ZIP. Start with **`GreenP_91_TPA.blend`** in Blender 5.3.1. It contains all eight scenes and opens on the night market.
+
+1. In the **Scene** menu at the top right, choose **00 Base Site** to see the carpark on an ordinary day. Then switch to **03 Stop Grab and Go** to see where the stand would go. Each scene loads the right camera and parked cars, so you can leave the collections alone.
+2. Press **Numpad 0** to switch between the camera and a free view. Without a number pad, choose **View → Cameras → Active Camera**. Drag with the middle mouse button to orbit, hold **Shift** while dragging to pan, and scroll to zoom.
+3. To save a new image, press **F12** to render it, then choose **Image → Save As**.
+
+Save a working copy before editing. Several scenes share the `Base_Site` collection, so moving a wall in one scene can move it in the others.
+
+| Scene | Where it appears | Spaces used | Spaces left for parking |
 | --- | --- | ---: | ---: |
 | 00 Base Site | Site and parking comparison | 0 | 148 |
 | 01 Food Truck | Slide 6 | 4 | 144 |
@@ -47,8 +58,6 @@ Use landscape mode. Tap **Next** to advance or the grid icon to jump to a slide.
 | 06 Permanent Storefront | Slide 8 | 5 | 143 |
 | 07 Night Market | Slides 13–14 | 56 | 92 |
 
-The other files are supporting studies: `GreenP_91_Base.blend` isolates the site, `GreenP_91_Popups.blend` focuses on temporary services and `GreenP_91_Concepts.blend` preserves earlier alternatives. **Use the master’s scene 07 for the final market**, not the earlier Large Events study.
+For the night market on slides 13 and 14, use **07 Night Market** in `GreenP_91_TPA.blend`. The **Large Events** scene in `GreenP_91_Concepts.blend` is an earlier design.
 
-## Using the work in a report
-
-For a short visual sequence, use **slide 1** for the site, **slide 3** for the proposed trial, **slide 9** for the alternatives and **slide 14** for the temporary event. The [figure index and team report cross-reference](REFERENCES.md) give the filenames, relevant report sections and the differences between the campus evidence and the deck’s assumptions.
+The other two files let you work with a smaller part of the project. `GreenP_91_Base.blend` contains just the site, and `GreenP_91_Popups.blend` focuses on the temporary setups.
